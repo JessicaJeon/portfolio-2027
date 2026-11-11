@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [
       {
-        url: "/og-image.jpg", // public/og-image.jpg (권장 1200×630px)
+        url: "/images/og-image.jpg", // public/images/og-image.jpg (권장 1200×630px)
         width: 1200,
         height: 630,
         alt: SITE_TITLE,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: ["/og-image.jpg"],
+    images: ["/images/og-image.jpg"],
   },
 };
 
