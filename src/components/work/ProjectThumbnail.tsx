@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
 
 type Props = {
@@ -11,7 +14,7 @@ type Props = {
 };
 
 /**
- * 썸네일 — 이미지가 없으면 브랜드 톤의 기본 그래픽을 보여줍니다.
+ * 썸네일 — 이미지가 없거나(null) 파일을 불러오지 못하면 브랜드 톤의 기본 그래픽을 보여줍니다.
  * 부모 요소는 position: relative + 고정 비율(aspect)이어야 합니다.
  */
 export default function ProjectThumbnail({
@@ -22,11 +25,14 @@ export default function ProjectThumbnail({
   zoomOnHover = false,
   priority = false,
 }: Props) {
+  // public 폴더에 아직 파일이 없을 때(404) 깨진 이미지 대신 기본 그래픽으로 전환
+  const [failed, setFailed] = useState(false);
+
   const zoom = zoomOnHover
     ? "transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.06]"
     : "";
 
-  if (imageUrl) {
+  if (imageUrl && !failed) {
     return (
       <Image
         src={imageUrl}
@@ -34,6 +40,7 @@ export default function ProjectThumbnail({
         fill
         sizes={sizes}
         priority={priority}
+        onError={() => setFailed(true)}
         className={`object-cover object-left-top ${zoom}`}
       />
     );

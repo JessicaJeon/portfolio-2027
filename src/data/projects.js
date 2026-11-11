@@ -69,50 +69,78 @@ export const projects = [
     },
   },
 
-  // ─────────────────────────────────────────────
-  // TODO: 아래 두 프로젝트는 기획서 초안 기준입니다.
-  //       실제 수치·이미지·상세 내용으로 교체해 주세요.
-  // ─────────────────────────────────────────────
   {
     id: "tongin-web-ecosystem",
     featured: false,
     category: "웹 플랫폼 · 내재화",
     title: "통인 계열사 통합 웹 생태계 구축",
     summary:
-      "분산된 계열사 브랜드(무브제 등)를 단일 Next.js 프론트엔드 환경으로 통합. Vercel·GitHub 자체 호스팅으로 외주 유지보수비 방어.",
-    techStack: ["Next.js", "Vercel", "GitHub", "Figma"],
-    imageUrl: null,
-    imageAlt: "",
+      "무브제, 통인에이치앤씨 등 분산된 4개 계열사 브랜드를 단일 Next.js 프론트엔드 환경으로 통합. Vercel·GitHub 자체 호스팅 파이프라인을 구축하여 연간 외주 유지보수 비용을 100% 방어했습니다.",
+    techStack: ["Next.js", "React", "Vercel", "GitHub", "Figma"],
+    imageUrl: "/images/tongin-web-ecosystem.png",
+    imageAlt: "무브제 및 통인 계열사 통합 웹사이트 포트폴리오 썸네일",
     liveUrl: "https://moveje.com",
-    role: "기획 · 디자인 · 프론트엔드 개발 · 운영",
-    metrics: [{ value: "100%", label: "외주 내재화" }],
-    features: [],
+    role: "기획 · UX/UI 디자인 · 프론트엔드 개발 · 운영",
+    metrics: [
+      { value: "100%", label: "외주 유지보수 내재화" },
+      { value: "4개", label: "계열사 웹 통합" },
+      { value: "5천만 원", label: "연간 비용 방어" }
+    ],
+    features: [
+      "파편화된 4개 계열사(통인익스프레스, 무브제, 에이치앤씨, 엔딩컨시어지) 웹 환경 통합",
+      "Figma를 활용한 브랜드 아이덴티티(BI) 및 일관된 UI/UX 디자인 시스템 구축",
+      "Next.js와 Vercel을 활용한 프론트엔드 자체 개발 및 CI/CD(자동 배포) 세팅",
+      "외부 에이전시에 의존하던 텍스트/이미지 수정 업무를 내부에서 즉각 처리할 수 있는 구조 확립"
+    ],
     details: {
-      situation: "계열사별로 웹사이트가 분산 운영되며 외주 유지보수 비용이 지속적으로 발생했습니다.",
-      task: "외부 개발사 의존 없이 직접 운영 가능한 통합 웹 환경이 필요했습니다.",
-      action: ["Next.js 기반 단일 프론트엔드 환경 설계", "GitHub–Vercel 자동 배포 파이프라인 구축"],
-      result: ["외주 유지보수 100% 내재화"],
+      situation: "계열사별로 웹사이트가 분산되어 외부 에이전시에 의해 관리되면서, 단순한 콘텐츠 수정에도 지속적인 외주 유지보수 비용과 시간 지연이 발생하고 있었습니다.",
+      task: "브랜드 일관성을 맞추고, 외부 개발사 의존 없이 내부 실무진이 즉각적으로 대응하고 운영할 수 있는 통합 웹 생태계 구축이 시급했습니다.",
+      action: [
+        "Figma를 이용해 4개 계열사의 브랜드 아이덴티티를 관통하는 일관된 UI/UX 가이드를 설계했습니다.",
+        "Next.js와 React 기반으로 단일 프론트엔드 환경을 직접 개발하여 코드의 재사용성을 높였습니다.",
+        "GitHub과 Vercel을 연동하여, 코드를 수정하면 즉시 라이브 서버에 반영되는 자동 배포 파이프라인을 세팅했습니다."
+      ],
+      result: [
+        "웹사이트 업데이트 및 유지보수 업무를 100% 내재화하는 데 성공했습니다.",
+        "수정 요청부터 반영까지 걸리는 시간을 대폭 단축하여 마케팅 민첩성을 확보했습니다.",
+        "외주 에이전시에 지불되던 연간 수천만 원 단위의 유지보수 비용을 완벽하게 방어했습니다."
+      ],
     },
   },
   {
     id: "brand-aeo-geo",
     featured: false,
-    category: "검색 최적화",
+    category: "검색 최적화 (SEO/AEO)",
     title: "브랜드 AEO/GEO 검색 최적화",
     summary:
-      "대화형 AI 검색 시대에 맞춘 브랜드 데이터 구조화. ChatGPT·Gemini 등 생성형 검색 환경에서의 브랜드 인지도 제고.",
-    techStack: ["Schema.org", "Next.js", "AEO/GEO"],
-    imageUrl: null,
-    imageAlt: "",
+      "대화형 AI 검색 시대(ChatGPT, Gemini 등)에 발맞춘 브랜드 데이터 구조화 전략. 검색엔진 최적화를 넘어 AI 답변 친화적 콘텐츠 구조로 개편하여 브랜드 인지도를 제고했습니다.",
+    techStack: ["Schema.org", "Wikidata", "Next.js", "AEO/GEO 전략"],
+    imageUrl: "/images/brand-aeo-geo.png",
+    imageAlt: "AEO 및 GEO 최적화를 위한 구조화 데이터 설계 및 AI 검색 노출 썸네일",
     liveUrl: null,
-    role: "전략 수립 · 데이터 구조화",
-    metrics: [],
-    features: [],
+    role: "AEO/GEO 전략 수립 · 데이터 구조화 · 시맨틱 웹 설계",
+    metrics: [
+      { value: "AI 노출", label: "생성형 검색 대응" },
+      { value: "구조화", label: "웹 데이터 마크업" }
+    ],
+    features: [
+      "전통적 SEO를 넘어 대화형 검색(AEO) 및 생성형 검색(GEO) 트렌드에 맞춘 콘텐츠 재설계",
+      "AI 에이전트가 쉽게 크롤링하고 이해할 수 있도록 시맨틱 웹(Semantic Web) 구조 적용",
+      "Wikidata 연동 및 Schema.org 기반의 정교한 구조화 데이터 마크업 기획",
+      "기업 웹 플랫폼 내 AI 인용률(Citation) 상승을 위한 정보 아키텍처 재배치"
+    ],
     details: {
-      situation: "검색 패러다임이 키워드 검색에서 대화형 AI 답변으로 이동하고 있었습니다.",
-      task: "AI가 브랜드 정보를 정확히 인용하도록 콘텐츠와 데이터를 재구성해야 했습니다.",
-      action: ["구조화 데이터(Schema.org) 설계 및 적용", "AI 답변 친화적 콘텐츠 구조 재편"],
-      result: ["생성형 검색 환경 대응 체계 마련"],
+      situation: "검색의 패러다임이 단순 키워드 검색(SEO)에서 ChatGPT, Gemini 등을 활용한 대화형 AI 답변(AEO/GEO)으로 빠르게 이동하는 변곡점이었습니다.",
+      task: "AI 챗봇들이 우리 브랜드(통인) 정보를 정확하게 학습하고 답변의 출처로 인용할 수 있도록, 웹사이트의 콘텐츠와 데이터를 AI 친화적으로 재구성해야 했습니다.",
+      action: [
+        "국내외 AEO/GEO 최신 전략과 AI 인용률(Citation rates) 알고리즘을 심도 있게 리서치했습니다.",
+        "브랜드 웹사이트의 핵심 정보들을 AI가 명확히 인식할 수 있도록 Schema.org 기반의 구조화 데이터로 기획 및 적용했습니다.",
+        "위키데이터(Wikidata) 통합 등, 생성형 검색 환경에서 브랜드 신뢰도와 가시성을 높이기 위한 다각적인 마크업 설계를 주도했습니다."
+      ],
+      result: [
+        "단순한 시각적 웹사이트를 넘어, 다가오는 AI 검색 시대에 선제적으로 대응하는 기업 웹 생태계 기틀을 마련했습니다.",
+        "검색엔진뿐만 아니라 AI 에이전트와의 상호작용을 고려한 브랜드 데이터 자산화에 기여했습니다."
+      ],
     },
   },
 ];
