@@ -19,7 +19,7 @@ const HERO = {
     name: "전지숙",
     after: "입니다.",
   },
-  ctaPrimary: { label: "이력서 및 경력기술서 다운로드", href: "/resume.pdf" },
+  ctaPrimary: { label: "이력서 및 경력기술서 다운로드" }, // 링크: public/resume.pdf
   ctaSecondary: { label: "프로젝트 보기", href: "#work" },
 };
 
@@ -110,8 +110,10 @@ export default function Hero() {
         >
           {/* Primary: 흰 버튼 → 호버 시 형광 그린 + 글로우 */}
           <a
-            href={HERO.ctaPrimary.href}
+            href="/resume.pdf"
             download
+            target="_blank"
+            rel="noopener noreferrer"
             className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-7 py-4 text-sm font-semibold text-ink transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-accent hover:shadow-[0_0_32px_-4px_#00FFAA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent sm:w-auto sm:text-base"
           >
             <DownloadIcon className="size-4 transition-transform duration-300 group-hover:translate-y-0.5" />

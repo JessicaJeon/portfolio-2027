@@ -10,7 +10,6 @@ import type { SVGProps } from "react";
 const CONTACT = {
   eyebrow: "CONTACT",
   headline: ["새로운 비즈니스 가치를", "함께 만들어갈 준비가 되었습니다."],
-  resumeUrl: "/resume.pdf",
   email: "gs2637@nate.com",
   phone: "010-2950-2637",
   linkedinUrl: "https://www.linkedin.com/in/jisuk-jeon-661b96222/",
@@ -109,7 +108,8 @@ export default function Contact() {
         >
           {/* Primary: 이력서 — 흰 배경 → 호버 시 형광 그린 */}
           <a
-            href={CONTACT.resumeUrl}
+            href="/resume.pdf"
+            download
             target="_blank"
             rel="noopener noreferrer"
             className={`${btnBase} bg-white text-ink hover:bg-accent hover:shadow-[0_0_36px_-6px_#00FFAA]`}
