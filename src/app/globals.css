@@ -1,0 +1,35 @@
+﻿@import "tailwindcss";
+
+/* 디자인 토큰 — Tailwind 유틸리티로 사용: bg-ink, text-accent 등 */
+@theme {
+  --color-ink: #111111;
+  --color-surface: #1a1a1a;
+  --color-line: #2a2a2a;
+  --color-accent: #00ffaa;
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+/* 다크 톤 스크롤바 (페이지 + 모달) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3a3a3a transparent;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: #f5f5f5;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-ink);
+}
