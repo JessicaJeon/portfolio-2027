@@ -11,6 +11,8 @@ type Props = {
   /** true면 부모 .group 호버 시 이미지 확대 */
   zoomOnHover?: boolean;
   priority?: boolean;
+  /** true면 좌상단 기준으로 크롭 (화면 캡처용), 기본은 가운데 기준 */
+  anchorTopLeft?: boolean;
 };
 
 /**
@@ -24,6 +26,7 @@ export default function ProjectThumbnail({
   sizes,
   zoomOnHover = false,
   priority = false,
+  anchorTopLeft = false,
 }: Props) {
   // public 폴더에 아직 파일이 없을 때(404) 깨진 이미지 대신 기본 그래픽으로 전환
   const [failed, setFailed] = useState(false);
@@ -41,7 +44,7 @@ export default function ProjectThumbnail({
         sizes={sizes}
         priority={priority}
         onError={() => setFailed(true)}
-        className={`object-cover object-left-top ${zoom}`}
+        className={`object-cover ${anchorTopLeft ? "object-left-top" : "object-center"} ${zoom}`}
       />
     );
   }

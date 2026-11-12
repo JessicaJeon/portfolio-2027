@@ -31,7 +31,8 @@ export default function ProjectCard({ project, index, onOpenDetail }: Props) {
       {/* ── 상단(와이드 카드는 좌측): 썸네일 ── */}
       <div
         className={`relative overflow-hidden bg-[#0c0c0c] ${
-          featured ? "aspect-[16/10] lg:aspect-auto lg:w-[58%] lg:min-h-[440px]" : "aspect-[16/10]"
+          // 일반 카드는 썸네일 원본 비율(1200×630)과 동일하게 → 잘림 없음
+          featured ? "aspect-[16/10] lg:aspect-auto lg:w-[58%] lg:min-h-[440px]" : "aspect-[1200/630]"
         }`}
       >
         <ProjectThumbnail
@@ -41,6 +42,7 @@ export default function ProjectCard({ project, index, onOpenDetail }: Props) {
           sizes={featured ? "(min-width: 1024px) 700px, 100vw" : "(min-width: 768px) 50vw, 100vw"}
           zoomOnHover
           priority={featured}
+          anchorTopLeft={featured}
         />
         {/* 하단 페이드: 이미지와 카드 본문을 자연스럽게 연결 */}
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />

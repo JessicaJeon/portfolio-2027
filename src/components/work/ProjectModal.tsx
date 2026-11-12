@@ -71,12 +71,17 @@ export default function ProjectModal({ project, onClose }: Props) {
             </div>
 
             {/* 썸네일 */}
-            <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#0c0c0c]">
+            <div
+              className={`relative w-full overflow-hidden bg-[#0c0c0c] ${
+                project.featured ? "aspect-[16/9]" : "aspect-[1200/630]"
+              }`}
+            >
               <ProjectThumbnail
                 imageUrl={project.imageUrl}
                 imageAlt={project.imageAlt}
                 title={project.title}
                 sizes="(min-width: 768px) 768px, 100vw"
+                anchorTopLeft={project.featured}
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#141414] via-transparent to-transparent" />
             </div>
