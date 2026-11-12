@@ -117,7 +117,7 @@ export const projects = [
     techStack: ["Schema.org", "Wikidata", "Next.js", "AEO/GEO 전략"],
     imageUrl: "/images/brand-aeo-geo.png",
     imageAlt: "AEO 및 GEO 최적화를 위한 구조화 데이터 설계 및 AI 검색 노출 썸네일",
-    liveUrl: null,
+    liveUrl: "https://docs.google.com/spreadsheets/d/1k93Xb3XA8nXgyR1hKOZXljuBPQQXVYgrlAr85xUxqBI/edit?gid=2038297653#gid=2038297653",
     role: "AEO/GEO 전략 수립 · 데이터 구조화 · 시맨틱 웹 설계",
     metrics: [
       { value: "AI 노출", label: "생성형 검색 대응" },
