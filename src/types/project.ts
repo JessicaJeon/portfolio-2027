@@ -17,6 +17,8 @@ export type Project = {
   imageUrl: string | null;
   imageAlt: string;
   liveUrl: string | null;
+  /** Live 버튼 문구 (생략 시 "Live App 보러가기") */
+  liveLabel?: string;
   role: string;
   metrics: Metric[];
   features: string[];

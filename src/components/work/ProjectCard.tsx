@@ -16,6 +16,7 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 export default function ProjectCard({ project, index, onOpenDetail }: Props) {
   const { featured, category, title, summary, techStack, imageUrl, imageAlt, liveUrl, metrics } =
     project;
+  const liveLabel = project.liveLabel ?? "Live App 보러가기";
 
   return (
     <motion.article
@@ -107,10 +108,10 @@ export default function ProjectCard({ project, index, onOpenDetail }: Props) {
               href={liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`${title} Live App 새 창에서 보기`}
+              aria-label={`${title} ${liveLabel} (새 창)`}
               className="group/btn inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-white px-5 py-3.5 text-sm font-semibold text-ink transition-all duration-300 hover:bg-accent hover:shadow-[0_0_28px_-6px_#00FFAA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
             >
-              Live App 보러가기
+              {liveLabel}
               <ArrowUpRightIcon className="size-4 transition-transform duration-300 group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
             </a>
           ) : (

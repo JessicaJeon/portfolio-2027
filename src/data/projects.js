@@ -14,6 +14,7 @@
  *  - imageUrl    : 썸네일 (public 폴더 기준 경로). null이면 기본 그래픽 표시
  *  - imageAlt    : 이미지 대체 텍스트 (접근성)
  *  - liveUrl     : 실제 구동 URL. null이면 'Live 준비 중'으로 표시
+ *  - liveLabel   : (선택) Live 버튼 문구. 생략하면 'Live App 보러가기'
  *  - role        : 담당 역할
  *  - metrics     : 핵심 성과 수치 [{ value, label }]
  *  - features    : 주요 기능 목록 (모달)
@@ -118,6 +119,7 @@ export const projects = [
     imageUrl: "/images/brand-aeo-geo.png",
     imageAlt: "AEO 및 GEO 최적화를 위한 구조화 데이터 설계 및 AI 검색 노출 썸네일",
     liveUrl: "https://docs.google.com/spreadsheets/d/1k93Xb3XA8nXgyR1hKOZXljuBPQQXVYgrlAr85xUxqBI/edit?gid=2038297653#gid=2038297653",
+    liveLabel: "솔루션 시트 보기",
     role: "AEO/GEO 전략 수립 · 데이터 구조화 · 시맨틱 웹 설계",
     metrics: [
       { value: "AI 노출", label: "생성형 검색 대응" },

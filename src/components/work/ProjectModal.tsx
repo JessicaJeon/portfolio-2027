@@ -148,7 +148,7 @@ export default function ProjectModal({ project, onClose }: Props) {
                   rel="noopener noreferrer"
                   className="group/btn mt-10 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-4 text-sm font-semibold text-ink transition-all duration-300 hover:bg-accent hover:shadow-[0_0_28px_-6px_#00FFAA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
                 >
-                  Live App 보러가기
+                  {project.liveLabel ?? "Live App 보러가기"}
                   <ArrowUpRightIcon className="size-4 transition-transform duration-300 group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
                 </a>
               )}
