@@ -11,7 +11,7 @@ type Props = {
   /** true면 부모 .group 호버 시 이미지 확대 */
   zoomOnHover?: boolean;
   priority?: boolean;
-  /** true면 좌상단 기준으로 크롭 (화면 캡처용), 기본은 가운데 기준 */
+  /** true면 좌상단 기준으로 크롭, 기본은 상단 가운데 기준 (화면 캡처의 헤더가 보이도록) */
   anchorTopLeft?: boolean;
 };
 
@@ -44,7 +44,7 @@ export default function ProjectThumbnail({
         sizes={sizes}
         priority={priority}
         onError={() => setFailed(true)}
-        className={`object-cover ${anchorTopLeft ? "object-left-top" : "object-center"} ${zoom}`}
+        className={`object-cover ${anchorTopLeft ? "object-left-top" : "object-top"} ${zoom}`}
       />
     );
   }

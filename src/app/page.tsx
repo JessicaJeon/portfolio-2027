@@ -1,6 +1,7 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
+import ImpactMetrics from "@/components/sections/ImpactMetrics";
 import About from "@/components/sections/About";
 import Work from "@/components/sections/Work";
 import Skills from "@/components/sections/Skills";
@@ -12,6 +13,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <ImpactMetrics />
         <About />
         <Work />
         <Skills />
