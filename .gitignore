@@ -8,3 +8,6 @@ next-env.d.ts
 .playwright-mcp
 .vercel
 .env*
+
+# 디자인 원본(PSD 등) — 저장소에 올리지 않음
+편집파일/
