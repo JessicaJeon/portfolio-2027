@@ -95,10 +95,14 @@ export default function CaseStudyModal({ study, onClose }: Props) {
               {/* 헤더 */}
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-medium tracking-[0.15em] text-accent">{study.category}</span>
-                <span aria-hidden className="text-neutral-700">·</span>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-0.5 text-[11px] font-semibold text-accent">
-                  AI 자동화 {study.automationRate}
-                </span>
+                {study.automationRate && (
+                  <>
+                    <span aria-hidden className="text-neutral-700">·</span>
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+                      AI 자동화 {study.automationRate}
+                    </span>
+                  </>
+                )}
               </div>
               <h3
                 id="case-modal-title"

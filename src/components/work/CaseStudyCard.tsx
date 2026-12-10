@@ -60,14 +60,16 @@ export default function CaseStudyCard({ study, index, wide, onOpen }: Props) {
           <p className="pt-1 font-mono text-xs tracking-[0.2em] text-neutral-500">
             CASE {String(index + 1).padStart(2, "0")}
           </p>
-          {/* AI 자동화율 배지 */}
-          <span
-            className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-semibold text-accent"
-            title="AI 자동화율"
-          >
-            <span aria-hidden className="size-1.5 rounded-full bg-accent" />
-            AI 자동화 {automationRate}
-          </span>
+          {/* AI 자동화율 배지 (값이 있을 때만) */}
+          {automationRate && (
+            <span
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-semibold text-accent"
+              title="AI 자동화율"
+            >
+              <span aria-hidden className="size-1.5 rounded-full bg-accent" />
+              AI 자동화 {automationRate}
+            </span>
+          )}
         </div>
 
         <h3

@@ -18,7 +18,8 @@ export interface ProjectCaseStudy {
   category: 'AI & DX Engineering' | 'Brand & Web Ecosystem' | 'Data & Growth (GEO)';
   title: string;
   subtitle: string;
-  automationRate: string;
+  /** (선택) AI 자동화율 배지 — 없으면 배지를 표시하지 않음 */
+  automationRate?: string;
   liveUrl?: string;
   /** (선택) 로그인·접근 제한이 걸린 데모 → 링크 대신 '비공개 데모' 표시 */
   liveRestricted?: boolean;
@@ -132,6 +133,27 @@ export const dxCaseStudies: ProjectCaseStudy[] = [
     impact: [
       '데이터 기반 가맹·상업용 부동산 의사결정 지원 웹앱 2종 실무 배포',
       'Schema.org 및 GEO 일일 모니터링 자동화로 AI 검색 노출 경쟁력 확보',
+    ],
+  },
+  {
+    id: 'tongin-express-renewal',
+    category: 'Brand & Web Ecosystem',
+    title: 'Tongin Express Homepage Renewal',
+    subtitle: '통인익스프레스 공식 홈페이지 Next.js 기반 전면 리뉴얼',
+    liveUrl: 'https://tongin-express-renewal.vercel.app',
+    // 프리뷰 인증(Basic Auth)이 걸린 사이트 → 공개 링크 대신 '비공개 데모'로 표시
+    // 공개 오픈 후 아래 줄을 삭제하면 Live Demo 버튼이 나타납니다.
+    liveRestricted: true,
+    // 썸네일: public/images/tongin-express-renewal.png (1200×630) 를 넣으면 자동 표시
+    imageUrl: '/images/tongin-express-renewal.png',
+    techStack: ['Next.js', 'React', 'Tailwind CSS', 'Vercel'],
+    problem:
+      '노후화된 기존 홈페이지 구조로 인한 낮은 모바일 사용성과 서비스 정보 탐색·견적 문의 동선의 비효율',
+    solution:
+      '기획·디자인·프론트엔드 개발을 단독 수행하여 Next.js 기반의 반응형 홈페이지로 전면 재구축하고, 서비스 소개부터 견적 문의까지 이어지는 전환 중심 UX 설계',
+    impact: [
+      '모바일 퍼스트 반응형 구조로 전 디바이스 일관된 브랜드 경험 제공',
+      'Vercel 기반 배포 파이프라인으로 콘텐츠 업데이트 및 유지보수 리드타임 단축',
     ],
   },
   {
