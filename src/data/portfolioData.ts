@@ -141,10 +141,6 @@ export const dxCaseStudies: ProjectCaseStudy[] = [
     title: 'Tongin Express Homepage Renewal',
     subtitle: '통인익스프레스 공식 홈페이지 Next.js 기반 전면 리뉴얼',
     liveUrl: 'https://tongin-express-renewal.vercel.app',
-    // 프리뷰 인증(Basic Auth)이 걸린 사이트 → 공개 링크 대신 '비공개 데모'로 표시
-    // 공개 오픈 후 아래 줄을 삭제하면 Live Demo 버튼이 나타납니다.
-    liveRestricted: true,
-    // 썸네일: public/images/tongin-express-renewal.png (1200×630) 를 넣으면 자동 표시
     imageUrl: '/images/tongin-express-renewal.png',
     techStack: ['Next.js', 'React', 'Tailwind CSS', 'Vercel'],
     problem:
